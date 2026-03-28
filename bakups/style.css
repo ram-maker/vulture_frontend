@@ -1,0 +1,149 @@
+body {
+  background-color: powderblue;
+}
+
+h1 {
+  color: blue;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar_left_content{
+  height: 40px;
+  width: 40px;
+}
+
+.profile_icon_item img{
+  right: auto;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.nav_links_items {
+  list-style-type: none;
+  background-color: #333333;
+  display: flex;
+  justify-content: space-evenly;
+  border-radius: 10px;
+  opacity: 90%;
+}
+
+.profile_icon {
+  border: 2px solid red;
+}
+
+
+.profile_dropdown_content{
+  display: none;
+}
+
+.profile_icon_item:hover .profile_dropdown_content{
+  width: 100px ;
+  height: 90px ;
+  display: block;
+  position: absolute;
+  right: 10px;
+  background-color: black;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.profile_dropdown_content a{
+  display: block;
+  color: whitesmoke;
+  font-weight: bold;
+  text-decoration: none;
+  height: 20px;
+  padding-left: 20px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.profile_dropdown_content a:hover{
+  background-color: rebeccapurple;
+}
+
+ul li a {
+  display: block;
+  color: whitesmoke;
+  text-align: center;
+  padding: 8px 18px;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+ul li a:hover {
+  background-color: rebeccapurple;
+}
+
+div[name="slider"] {
+  width: 1000px;
+  height: 800px;
+  margin: 30px auto;
+}
+
+div[name="slider"] img {
+  width: 1000px;
+  height: 800px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 20px;
+  position: absolute;
+  animation-name: fade;
+  animation-duration: 9s;
+  transition: ease-in-out;
+  object-fit: cover;
+  animation-direction: alternate;
+  animation-iteration-count: infinite;
+}
+
+
+img:nth-child(1) {
+  animation-delay: 0s;
+}
+
+img:nth-child(2) {
+  animation-delay: 3s;
+}
+
+img:nth-child(3) {
+  animation-delay: 6s;
+}
+
+@keyframes fade {
+  0% {
+    opacity: 1;
+  }
+
+  33% {
+    opacity: 0;
+  }
+
+  67% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+
+
+
+/* Adding 'body' or the parent container increases specificity */
+.activity_explorer h2 {
+  /* padding-top: 10px; */
+  /* padding-bottom: 100px; */
+  margin: 0px;
+  padding: 20px;
+  font-size: 100px;
+  font-style: italic;
+  text-align: center;
+}
